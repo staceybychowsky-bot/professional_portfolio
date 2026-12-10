@@ -23,17 +23,17 @@ A responsive, six-page restaurant website built in vanilla JavaScript, HTML and 
 
 - Searchable, filterable menu with a product details window (sizes, quantity, special instructions)
 - Shopping cart that persists in `localStorage`, with promo codes and delivery or pickup pricing
-- Validated checkout and table reservation flows, clearly labelled as demos
+- Validated checkout and table reservation flows, clearly labeled as demos
 - Built with AI-assisted development and deployed with GitHub Pages
 
 [Live site](https://staceybychowsky-bot.github.io/smash_and_groove/) · [Repository](https://github.com/staceybychowsky-bot/smash_and_groove)
 
 ## Built with
 
-- HTML5 and CSS3, with CSS custom properties for the colour theme
+- HTML5 and CSS3, with CSS custom properties for the color theme
 - Responsive layouts using CSS Grid and Flexbox
 - A CSS-only mobile navigation menu (no JavaScript needed)
-- Accessibility basics: semantic sections, labelled navigation and form fields, visible focus styles and reduced-motion support
+- Accessibility basics: semantic sections, labeled navigation and form fields, visible focus styles and reduced-motion support
 
 ## Project structure
 
@@ -50,7 +50,7 @@ Open `index.html` in a browser. No build step or dependencies are needed.
 
 ## Customize
 
-- **Colours:** edit the variables in the `:root` block at the top of `style.css` to recolour the whole site.
+- **Colors:** edit the variables in the `:root` block at the top of `style.css` to recolor the whole site.
 - **Projects:** each project is an `<article class="project-card">` in the Projects section of `index.html`. Copy one to add a new project. Add the `project-featured` class to make a card span the full width.
 
 ## Deployment
